@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arsenal+SC:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Paprika&display=swap" rel="stylesheet">
+    <title> Bitacora Segundo Parcial </title>
+</head>
+<body>
+    <!-- Menú lateral -->
+    <div class="menu_lateral">
+        <header class="caja_principal">
+            <div class="logo">
+                <a href="#">A I F O S</a>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#inicio"><i class="fa-solid fa-house"></i><span>Inicio</span></a></li>
+                    <li><a href="#tipres"><i class="fa-solid fa-pen-nib"></i><span>Tipografia Responsiva</span></a></li>
+                    <li><a href="#ImaAda"><i class="fa-solid fa-image"></i><span>Imagenes Adaptativas</span></a></li>
+                    <li><a href="#ReiFun"><i class="fa-solid fa-leaf"></i><span>Reino Fungi</span></a></li>
+                    <li><a href="#tiphon"><i class="fa-solid fa-list"></i><span>Tipos de Hongos</span></a></li>
+                    <li><a href="#honpec"><i class="fa-solid fa-hand-point-up"></i><span>Hongos Peculiares</span></a></li>
+                    <li><a href="#contacto"><i class="fa-solid fa-phone"></i><span>Contacto</span></a></li>
+                </ul>
+            </div>
+        </header>
+    </div>
+
+    <!-- Intro -->
+    <div class="cont">
+        <h1 id="inicio">Diseño Adaptativo: Tipografia e Imagenes Responsivas</h1>
+    </div>
+    <div class="cont2">
+        <p>En esta pequeña pagina se explicara brevemente el como funcionan las Tipografia y las Imagenes Responsivas y como es que pueden aplicarse para no complicarce tanto con ejemplos bastantes sencillos.</p>
+        <br>
+        <p>En esta sección te daré un ejemplo de lo que veremos y cómo se aplicarán algunos elementos, en este caso te mostraré las unidades de medida.</p>
+    </div>
+
+    <!-- Ejemplo tipografía -->
+    <div class="cont3">
+        <h1 class="titulo-em">Titulo bien perron, bien aca</h1>
+        <br>
+        <h2 class="subtitulo-vmax">Un subtitulo nada más por compromiso</h2>
+        <br>
+        <p class="texto-vw">Descripción aca bien cool e intereante (como todo tu proyecto)</p>
+    </div>
+
+    <!-- Tipografía responsiva -->
+    <h1 class="titulo_inicial" id="tipres">Tipografia Responsiva</h1>
+    <section class="baby">
+        <h2>Tipografía: Baby Donuts (DaFont)</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque vitae eros nec magna commodo aliquet.</p>
+    </section>
+
+    <section class="homemade">
+        <h2>Tipografía: Homemade Apple (Google Fonts)</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at odio vitae sem tincidunt porttitor.</p>
+    </section>
+
+    <section class="paprika">
+        <h2>Tipografía: Paprika (Google Fonts)</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam luctus nisl vel viverra ultricies.</p>
+    </section>
+
+    <!-- Imagenes adaptativas -->
+    <h1 class="titulo_inicial" id="ImaAda">Imagenes Adaptativas</h1>
+    <div class="cont">
+        <img src="Imagenes/salmon-600x600.jpg"
+             srcset="Imagenes/naranja-300x300.jpg 300w,
+                     Imagenes/salmon-600x600.jpg 600w,
+                     Imagenes/cafe-900x900.jpg 900w,
+                     Imagenes/negro-1200x1200.jpg 1200w"
+             sizes="(max-width:480px) 95vw,
+                    (max-width:768px) 85vw,
+                    (max-width:1200px) 1200px,
+                    65vw" 
+             alt="Imagen responsiva"
+             class="imagen"
+             loading="lazy">
+    </div>
+
+    <picture class="cont-picture">
+        <source media="(max-width: 600px)" srcset="Imagenes/bosque-vert.jpg" type="image/wadp">
+        <source media="(min-width: 601px)" srcset="Imagenes/bosque-vert.jpg">
+        <img src="Imagenes/bosque-hori.jpg" alt="">
+    </picture>
+
+    <!-- Reino Fungi -->
+    <div class="titulo_inicial">
+        <h1 id="ReiFun">Reino Fungi</h1>
+    </div>
+    <div class="contenedor_inicial">
+        <p>En esta pequeña pagina dare a conocer solo una pequeña parte del reino fungi, ya que es un tema que me interesa mucho y que es 
+            un tema bastante interesante por todas sus especies. No soy una gran conocedora del tema pero aun asi me gustaria compartir un poco
+            del contenido respecto a estos porque tal vez asi la gente se interese un poco más y puedan ser mas conocidos y mas que nada por que 
+            son lindos y tienen difentes formas.
+        </p>
+    </div>
+
+    <!-- Tipos de hongos -->
+    <div class="titulo">
+        <h1 id="tiphon">Tipos de Hongos</h1>
+    </div>
+    <main class="contenido">
+        <!-- Hongos Venenosos -->
+        <div class="elemento-contenido">
+            <h1>Hongos Venenosos</h1>
+            <br>
+            <h2>Hongo de la muerte (Amanita phalloides)</h2>
+            <p>El Amanita phalloides, conocido como “hongo de la muerte” o death cap, es uno de los hongos más venenosos del mundo. Originario 
+                de Europa, hoy está presente en casi todos los continentes excepto la Antártida.
+                <br>
+                Se parece a las setas comestibles, pero contiene amatoxinas que resisten la cocción y dañan gravemente las células del cuerpo, 
+                afectando el hígado, riñones y sistema nervioso.
+            </p>
+            <br>
+                <img src="Imagenes/Hongo de la muerte.jpg" alt="Hongo de la muerte">
+            <br>
+            <h2>Galerina Marginata</h2>
+            <p>La Galerina marginata es un hongo venenoso que crece sobre madera en descomposición y contiene las mismas amatoxinas que el 
+                “hongo de la muerte”. Es común en el hemisferio norte y Australia.
+                <br>
+                Provoca daños graves en el hígado y los riñones, además de diarrea, vómitos e hipotermia, pudiendo causar la muerte si no se 
+                trata.
+                <br>
+                Algunas personas la han confundido con hongos alucinógenos Psilocybe, lo que ha provocado varios casos de intoxicación mortal.
+            </p>
+            <br>
+                <img src="Imagenes/Galerina Marginata.jpg" alt="">
+            <br>
+            <h2>Lepiota brunneoincarnata</h2>
+            <p>El deadly dapperling es un hongo muy venenoso común en Europa y Asia, cuyo nombre en inglés significa “muerte elegante”.
+                <br>
+                Contiene amatoxinas, como la Galerina marginata y el Amanita phalloides, y puede confundirse fácilmente con especies comestibles.
+                <br>
+                Su ingestión accidental causa daño severo al hígado y puede ser letal sin tratamiento rápido.
+            </p>
+            <br>
+                <img src="Imagenes/Deadly Dapperling.jpg" alt="">
+        </div>
+
+        <!-- Hongos Alucinógenos -->
+        <div class="elemento-contenido">
+            <h1>Hongos Alusinigenos</h1>
+            <br>
+            <h2>Psilocybe cubensis</h2>
+            <p>El Psilocybe cubensis es el hongo alucinógeno más común del mundo, presente en América, el sur de Asia y Australia, donde suele 
+                crecer sobre estiércol bovino.
+                <br>
+                Existen muchas variedades cultivadas con diferentes formas, colores y efectos.
+                Su ingrediente activo es la psilocibina, un compuesto que actúa sobre los receptores de serotonina del cerebro, produciendo los
+                efectos psicodélicos o “viajes” característicos de las setas mágicas.
+            </p>
+            <br>
+                <img src="Imagenes/Psilocybe Cyanofibrillisa.jpg" alt="">
+            <br>
+            <h2>Panaeolus cinctulus</h2>
+            <p>El panaeolus cinctulus es un hongo moderadamente venenoso que contiene poderosas toxinas. El consumo puede tener un efecto 
+                negativo que incluye náuseas, vómitos, aumento de la frecuencia cardíaca, convulsiones, confusión y ataques de pánico.
+            </p>
+            <br>
+                <img src="Imagenes/Panaeolus Cinctulus.jpg" alt="">
+            <br>
+            <h2>Amanita Muscaria</h2>
+            <p>El principal hongo alucinógeno rojo es la Amanita muscaria, también conocida como falso matamoscas o falsa oronja, que es un 
+                hongo venenoso y psicoactivo que se consume en algunas culturas por sus efectos enteógenos. Se distingue por su sombrero rojo 
+                brillante con manchas blancas y es un hongo cosmopolita que se puede encontrar en el orden de los Agaricales. 
+            </p>
+            <br>
+                <img src="Imagenes/Amanita muscaria.jpg" alt="">
+        </div>
+
+        <!-- Hongos Comestibles -->
+        <div class="elemento-contenido">
+            <h1>Hongos Comestibles</h1>
+            <br>
+            <h2>Shiitake</h2>
+            <p>Originario de China, el consumo de este hongo se ha extendido por las gastronomías de todo el Sudeste de Asia, siendo muy 
+                conocida en la gastronomía japonesa. La seta shiitake tiene un sombrero de calor marrón oscuro y el interior es de tonos crema. 
+                Destaca su potente olor a madera y es especialmente valorado para su uso en guisos, sopas, sushi y ensaladas.
+            </p>
+            <br>
+                <img src="Imagenes/Shiitake.jpg" alt="">
+            <br>
+            <h2>Porcini</h2>
+            <p>Más conocido entre los tipos de hongos comestibles en España como boletus, estas son una de las setas comestibles estrella de 
+                la cocina italiana. Son de textura muy suave y de carne densa. Su tronco es blanco, con una suave capa marrón que lo cubre hasta
+                el sombrero. Su sabor recuerda a la nuez y se usan en ensaladas y salteados o risottos.
+            </p>
+            <br>
+                <img src="Imagenes/Porcini.jpg" alt="">
+               <br> 
+            <h2>Trompetilla amarilla</h2>
+            <p>Una de las setas comestibles más fáciles de usar en cocina por su sabor dulce es el camagroc, rebozuelo amarillo o trompeta amarilla.
+                Resulta de aspecto muy característico, por lo que es muy fácil de identificar en su estado silvestre.
+            </p>
+            <br>
+                <img src="Imagenes/Trompetilla amarilla.jpg" alt="">
+        </div>
+    </main>
+
+    <!-- Hongos Peculiares -->
+    <div class="titulo">
+        <h1 id="honpec">Hongos peculiares</h1>
+    </div>
+    <div class="elemento_contenido2">
+        <div>
+            <h2>Hydnellum peckii</h2>
+            <p>Este hongo habita en Norteamérica y algunas partes de Europa. Su distintiva forma blanca con manchas rojas lo ha hecho acreedor 
+                de sobrenombres como diente sangrante, diente de jugo rojo y diente del Diablo.
+                <br>
+                En su etapa temprana, el hongo segrega una sustancia roja con propiedades anticoagulantes. No es tóxico, pero tiene un sabor muy
+                amargo y no se puede comer.
+            </p>
+                <img src="Imagenes/Hydnellum peckii.jpg" alt="">
+        </div>
+        <div>
+            <h2>Trametes versicolor</h2>
+            <p>Es uno de los hongos más prolíficos del mundo y se puede encontrar en casi cualquier bosque húmedo. Es fácil de reconocer y sus 
+                patrones de color varían dependiendo de la región.
+                <br>
+                Algunos estudios aseguran que tiene propiedades medicinales, que incluso podrían ser efectivas contra algunos tipos de cáncer, 
+                pero todavía está en debate científico.
+            </p>
+                <img src="Imagenes/Trametes versicolor.jpg" alt="">
+        </div>
+        <div>
+            <h2>Lactarius indigo</h2>
+            <p> El hongo crece en bosques coníferos de Norte y Centroamérica, al igual que en Asia. El hongo resguarda una sustancia lechosa, o
+                látex, de color azul que se vuelve verde al exponerse al aire.
+                <br>
+                El hongo es considerado venenoso, pero no en niveles mortales y es comercializado en mercados chinos, guatemaltecos y mexicanos.
+            </p>
+                <img src="Imagenes/Lactarius indigo.jpg" alt="">
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3 id="contacto">A I F O S</h3>
+                <p>Contactame por: al232457@alumnos.uacj.mx</p>
+                <p>No tengo mucho que decir, pero estoy curiosa a lo mejor te hago reir ;)</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
